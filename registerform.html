@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="icon" href="android-chrome-192x192.png">
+<style>
+body{
+font-family:times new roman;
+background-image:linear-gradient(120deg,blue,pink,blue);
+animation-name:bg;
+animation-duration:2s;
+animation-iteration-count:250;
+height:100vh;
+}
+@keyframes bg{
+0%{background-image:linear-gradient(120deg,blue, pink,blue);}
+100%
+{background-image:linear-gradient(120deg,pink,blue, pink);}
+}
+.center{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+width: 29vw;
+background: lavender;
+border-radius: 30px;
+}
+.center h1{
+color: purple;
+text-align: center;
+padding: 0 0 20px 0;
+border-bottom: 1px solid purple;
+}
+.center form{
+padding: 0 40px;
+}
+form .txt_field{
+position: relative;
+border-bottom: 2px solid purple;
+margin: 30px 0;
+}
+.txt_field input{
+width: 100%;
+padding: 0 5px;
+height: 40px;
+font-size: 16px;
+border: none;
+background:none;
+outline: none;
+}
+.txt_field label{
+position: absolute;
+top: 50%;
+color: purple;
+font-size: 16px;
+}
+.txt_field span::before{
+content: ';
+position: absolute;
+width: 0px;
+height: 2px;
+background: orange ;
+transition: .6s;
+}
+.txt_field input:focus ~ label,
+.txt_field input:valid ~ label{
+top:-10px;
+color: orange;
+}
+.txt_field input:focus ~ span::before,
+.txt_field input:valid~ span::before{
+width: 100%;
+}
+input[type="Submit"]{
+width: 100%;
+height: 50px;
+border: 1px solid;
+border-radius: 25px;
+font-size: 20px;
+font-weight: 700;
+cursor: pointer;
+}
+input[type="Submit"]:hover{
+background: purple;
+color: white;
+transition: .5s;
+}
+.signup_link{
+margin: 30px 0;
+text-align: center;
+font-size: 16px;
+color: black;
+}
+.signup_link a{
+color: purple;
+text-decoration: none;
+}
+.signup_link a:hover{
+color: darkblue;
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<div class="center">
+<h1>Register</h1>
+<form>
+<div class="txt_field">
+<input type="text" name="name" required>
+<span></span>
+<label>Name</label>
+</div>
+<div class="txt_field">
+<input type="email" name="email" required>
+<span></span>
+<label>Email</label>
+</div>
+<div class="txt_field">
+<input type="password" name="password" required>
+<span></span>
+<label>Password</label>
+</div>
+<div class="txt_field">
+<input type="password" name="cpassword" required>
+<span></span>
+<label>Confirm Password</label>
+</div>
+<input name="submit" type="Submit" value="Sign Up">
+<div class="signup_link">
+Have an Account ? <a href=" ">Login Here</a>
+</div>
+</form>
+</div>
+</body>
+</html>
